@@ -1,0 +1,21 @@
+﻿__pycache__/
+.pytest_cache/
+.vscode/
+*.py
+*.csv
+*.ipynb
+*.kt
+test/
+moves_api/
+java projects/
+PP_prectica/
+Дз/
+confest.py
+diabetes.csv
+dzjs.html
+Priloz.kt
+probnik.py
+services.py
+test_app.py
+test_format_price.py
+utils.py
